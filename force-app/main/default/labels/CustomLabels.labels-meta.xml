@@ -7,4 +7,11 @@
         <shortDescription>Dev1-semanticmerge</shortDescription>
         <value>1</value>
     </labels>
+    <labels>
+        <fullName>Siri1</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Siri1</shortDescription>
+        <value>1</value>
+    </labels>
 </CustomLabels>
