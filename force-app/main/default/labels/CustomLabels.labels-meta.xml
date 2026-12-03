@@ -7,4 +7,18 @@
         <shortDescription>Portal_Welcome</shortDescription>
         <value>1</value>
     </labels>
+    <labels>
+        <fullName>Test_Demo1</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Test_Demo1</shortDescription>
+        <value>1</value>
+    </labels>
+    <labels>
+        <fullName>Test_Demo3</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Test_Demo3</shortDescription>
+        <value>3</value>
+    </labels>
 </CustomLabels>
