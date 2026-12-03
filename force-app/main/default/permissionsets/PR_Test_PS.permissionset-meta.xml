@@ -18,4 +18,6 @@
         <viewAllFields>false</viewAllFields>
         <viewAllRecords>false</viewAllRecords>
     </objectPermissions>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>PR_Test_PS</label>
 </PermissionSet>
